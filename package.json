@@ -1,0 +1,35 @@
+{
+  "name": "dsh-provider-folding",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": []
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "client.js",
+    "index.js",
+    "cordis.patch.yml"
+  ],
+  "description": "DSH NEXT 模型选择器：按提供商折叠分组并记住展开状态",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "model-picker"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
